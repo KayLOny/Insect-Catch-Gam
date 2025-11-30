@@ -1,1 +1,1 @@
-# Insect-Catch-Gam
+# Insect-Catch-Game
